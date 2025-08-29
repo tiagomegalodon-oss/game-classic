@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Retro Celular Shooter — v3.2 (2 Chefões)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="frame">
+    <div id="topbar">
+      <div id="title">RETRO PHONE SHOOTER</div>
+      <div id="hud">
+        <span id="score">000000</span>
+        <span id="stage">Fase 1</span>
+        <span id="lives"></span>
+      </div>
+    </div>
+    <canvas id="game" width="200" height="120"></canvas>
+    <div id="bottomBar">
+      <button id="btnStart" class="ui">Iniciar / Reiniciar (Enter)</button>
+      <button id="btnPause" class="ui">Pausar (P)</button>
+      <button id="btnMute" class="ui">Som (M)</button>
+    </div>
+  </div>
+
+  <footer id="creditos">Jogo desenvolvido por <strong>Thiago Menezes</strong></footer>
+
+  <div id="help">
+    <p><strong>Controles:</strong> Setas/WASD para mover • Espaço para atirar • P para pausar • Enter para iniciar</p>
+    <p>Toque: arraste para mover • Toque duplo para atirar</p>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
